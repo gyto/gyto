@@ -13,16 +13,18 @@ I led the React, Next.js and TypeScript side and a team of 2 developers.
 ### 🛠 What I work with
 - **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, design systems
 - **Data and state:** React Query, SWR, Redux, Zustand, React Hook Form, TanStack Table
-- **Backend:** Node.js, REST and GraphQL APIs, Prisma, PostgreSQL, MySQL, Redis, Auth.js, SSO
+- **Backend:** Node.js, REST and GraphQL APIs, Prisma, PostgreSQL, MySQL, Redis, Auth.js, SSO, OIDC, Microsoft Entra ID
+- **AI features:** LLM integration, streaming agent UIs, AG-UI, Server-Sent Events, human-in-the-loop review, Workers AI, Ollama
 - **Mobile:** Capacitor, React Native
-- **Testing and delivery:** Jest, React Testing Library, Playwright, GitHub Actions, Docker, Sentry
-- **Cloud:** Azure, AWS, Vercel
+- **Testing and delivery:** Jest, Vitest, React Testing Library, Playwright, axe accessibility checks, GitHub Actions, Docker, Sentry
+- **Cloud:** Azure, AWS, Vercel, Cloudflare Workers, Cloudflare D1
 
 ### 💡 What I care about
 Clean, tested code, components other developers like to reuse, and fixing problems
 for real customers, from the bug report to the release and the follow-up.
 
 ### 📦 Projects
+- [second-opinion](https://github.com/gyto/second-opinion): prior-authorization review queue with a chat workflow, streamed agent steps and signed decisions. Next.js, Cloudflare Workers, D1, Entra ID sign-in
 - [portfolio](https://github.com/gyto/portfolio): my personal portfolio site ([live](https://gyto.github.io/portfolio/))
 - [mailgun-template-action](https://github.com/gyto/mailgun-template-action): GitHub Action that creates and versions Mailgun email templates
 - [react-use-tag-truncator](https://github.com/gyto/react-use-tag-truncator): React hook that truncates items in a list
