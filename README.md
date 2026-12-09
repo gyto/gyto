@@ -24,7 +24,7 @@ Clean, tested code, components other developers like to reuse, and fixing proble
 for real customers, from the bug report to the release and the follow-up.
 
 ### 📦 Projects
-- [second-opinion](https://github.com/gyto/second-opinion): prior-authorization review queue with a chat workflow, streamed agent steps and signed decisions. Next.js, Cloudflare Workers, D1, Entra ID sign-in
+- [second-opinion](https://github.com/gyto/second-opinion): prior-authorization review queue with a chat workflow, streamed agent steps and signed decisions. Next.js, Cloudflare Workers, D1, Entra ID sign-in ([live](https://second-opinion.gyto23.workers.dev/))
 - [portfolio](https://github.com/gyto/portfolio): my personal portfolio site ([live](https://gyto.github.io/portfolio/))
 - [mailgun-template-action](https://github.com/gyto/mailgun-template-action): GitHub Action that creates and versions Mailgun email templates
 - [react-use-tag-truncator](https://github.com/gyto/react-use-tag-truncator): React hook that truncates items in a list
